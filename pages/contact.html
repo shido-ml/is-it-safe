@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>お問い合わせ｜調べてから使う</title>
+  <meta name="description" content="お問い合わせ窓口（準備中）。" />
+  <link rel="canonical" href="https://shirabetekaratsukau.com/pages/" />
+  <link rel="stylesheet" href="../assets/css/style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">本文へスキップ</a>
+
+  <header class="header">
+    <div class="container header-inner">
+      <a class="brand" href="../index.html" aria-label="ホームへ">
+        <div class="brand-badge" aria-hidden="true"></div>
+        <div class="brand-title">
+          <strong>調べてから使う</strong>
+          <span>アプリ・サイトの注意点を整理</span>
+        </div>
+      </a>
+
+      <nav class="nav" aria-label="グローバルナビゲーション">
+                <a href="./all-articles.html">記事一覧</a>
+<a href="./about.html">このサイトについて</a>
+        <a href="./policy.html">運営ポリシー</a>
+        <a href="./contact.html">お問い合わせ</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="main">
+    <div class="container">
+      
+
+<section class="section">
+  <h2>お問い合わせ</h2>
+  <p>
+    不具合報告・内容の訂正依頼・掲載希望などはこちらからお願いします。<br>
+    できるだけ早く確認しますが、返信まで<strong>数日かかる場合</strong>があります。
+  </p>
+
+  <div class="callout">
+    <h3>まず確認してほしいこと</h3>
+    <ul>
+      <li>このサイトは<strong>公開情報を整理</strong>する目的で、個別のトラブル解決を保証できません</li>
+      <li>緊急（不正利用・金銭被害など）の場合は、まず<strong>公式サポート / カード会社 / 警察相談</strong>をご検討ください</li>
+      <li>個人情報（パスワード・SMSコード・クレカ番号など）は<strong>絶対に送らない</strong>でください</li>
+    </ul>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="form">
+  <h2 id="form">連絡フォーム（静的サイト用）</h2>
+ 
+
+  <div class="card">
+    <h3 style="margin:0 0 10px; font-size:15.5px;">フォーム</h3>
+
+    <!--
+      ✅ 送信を“完全に動かす”には、どれかに差し替えてください：
+      - Formspree（action="https://formspree.io/f/xxxxxx"）
+      - Netlify Forms（data-netlify="true"）
+      - Googleフォーム（別ページに誘導）
+      いまは「ダミー」で送信できない設定です（安全のため）。
+    -->
+
+    <form id="contactForm" action="#" method="post" novalidate>
+      <div class="grid two" style="margin-top:10px;">
+        <label class="card" style="padding:12px;">
+          <div class="note-mini" style="margin-bottom:6px;">お名前（ニックネーム可）</div>
+          <input name="name" type="text" placeholder="例：匿名" style="width:100%; padding:12px; border-radius:12px; border:1px solid var(--line);" />
+        </label>
+
+        <label class="card" style="padding:12px;">
+          <div class="note-mini" style="margin-bottom:6px;">返信用メール（任意）</div>
+          <input name="email" type="email" inputmode="email" autocomplete="email"
+                 placeholder="例：you@example.com"
+                 style="width:100%; padding:12px; border-radius:12px; border:1px solid var(--line);" />
+          <div class="muted" style="margin-top:8px;">
+            ※ 返信が必要な場合は入力してください。入力がない場合、返信できません。
+          </div>
+        </label>
+      </div>
+
+      <div class="grid two" style="margin-top:12px;">
+        <label class="card" style="padding:12px;">
+          <div class="note-mini" style="margin-bottom:6px;">カテゴリ</div>
+          <select name="type" style="width:100%; padding:12px; border-radius:12px; border:1px solid var(--line); background:#fff;">
+            <option value="">選択してください</option>
+            <option value="correction">内容の訂正・誤り報告</option>
+            <option value="request">検証リクエスト（このアプリ/サイト見てほしい）</option>
+            <option value="bug">サイト不具合</option>
+            <option value="other">その他</option>
+          </select>
+          <div class="muted" style="margin-top:8px;">
+            ※ 検証リクエストは「URL」「不安な点」を入れると早いです。
+          </div>
+        </label>
+
+        <label class="card" style="padding:12px;">
+          <div class="note-mini" style="margin-bottom:6px;">対象（アプリ名 / サイトURL）</div>
+          <input name="target" type="text" placeholder="例：https://example.com / アプリ名"
+                 style="width:100%; padding:12px; border-radius:12px; border:1px solid var(--line);" />
+          <div class="muted" style="margin-top:8px;">
+            ※ URLが分かる場合はコピペが助かります。
+          </div>
+        </label>
+      </div>
+
+      <label class="card" style="padding:12px; margin-top:12px; display:block;">
+        <div style="display:flex; justify-content:space-between; align-items:center; gap:10px;">
+          <div class="note-mini">内容（できるだけ具体的に）</div>
+          <div class="note-mini"><span id="count">0</span>/1200</div>
+        </div>
+        <textarea id="message" name="message" rows="7"
+                  placeholder="例）このサイトで『無料で読める』と書いてあるけど、広告が多くて不安。通知を許可しろと出た。こういう時どう判断すればいい？"
+                  style="width:100%; padding:12px; border-radius:12px; border:1px solid var(--line); resize:vertical;"></textarea>
+        <div class="muted" style="margin-top:8px;">
+          ※ スクショURLや参考リンクがあると、状況が分かりやすいです。
+        </div>
+      </label>
+
+      <label style="display:flex; gap:10px; align-items:flex-start; margin-top:12px;">
+        <input id="agree" type="checkbox" style="margin-top:4px;">
+        <span class="muted">
+          <a href="./policy.html" style="text-decoration:underline;">運営ポリシー</a>と
+          <a href="#privacy" style="text-decoration:underline;">プライバシー（下記）</a>に同意します。
+        </span>
+      </label>
+
+      <div style="display:flex; gap:10px; flex-wrap:wrap; margin-top:12px;">
+        <button id="submitBtn" type="submit" style="padding:12px 14px; border-radius:12px; border:1px solid var(--line); background:var(--accent); color:#fff; font-weight:600; cursor:pointer;">
+          送信する（現在は準備中）
+        </button>
+        <a href="../index.html" class="card" style="padding:12px 14px; display:inline-flex; align-items:center;">
+          ホームへ戻る
+        </a>
+      </div>
+
+      <div class="helper" style="margin-top:12px;">
+       
+
+      <div id="formToast" hidden aria-live="polite"
+           style="margin-top:12px; background:#111827; color:#fff; padding:10px 12px; border-radius:12px; font-size:13px;">
+      </div>
+    </form>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="template">
+  <h2 id="template">書いてくれると助かるテンプレ</h2>
+  <div class="box">
+    <ul>
+      <li><strong>対象：</strong>（アプリ名 / サイトURL）</li>
+      <li><strong>不安な点：</strong>（課金 / 個人情報 / 通知 / 偽サイト / ログイン など）</li>
+      <li><strong>状況：</strong>（どこから開いたか、何を押したか）</li>
+      <li><strong>画面：</strong>（スクショURLがあれば）</li>
+    </ul>
+  </div>
+</section>
+
+<section class="section" id="privacy" aria-labelledby="privacy-title">
+  <h2 id="privacy-title">プライバシー（簡易）</h2>
+  <p>
+    お問い合わせで受け取った内容は、<strong>返信</strong>・<strong>記事の改善</strong>・<strong>誤りの訂正</strong>の目的で利用します。<br>
+    送っていただいた情報を、そのまま個人が特定できる形で公開することはしません（公開する場合は内容を一般化します）。
+  </p>
+  
+</section>
+
+
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="row">
+        <div>
+          <span class="badge">調べてから使う.com</span>
+          <small>※ 本サイトは公開情報をもとに整理するもので、特定サービスの利用を推奨・保証するものではありません。</small>
+          <small>※ 記載内容は更新される可能性があります。重要な判断は公式情報の確認をおすすめします。</small>
+        </div>
+        <div>
+          <small><a href="./policy.html">運営ポリシー</a> / <a href="./contact.html">お問い合わせ</a></small>
+          <small>© 2026 調べてから使う</small>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <script src="../assets/js/contact.js" defer></script>
+</body>
+</html>
